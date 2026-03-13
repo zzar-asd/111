@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的简易网站</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">我的网站</div>
+            <ul class="nav-links">
+                <li><a href="#home">首页</a></li>
+                <li><a href="#about">关于</a></li>
+                <li><a href="#services">服务</a></li>
+                <li><a href="#contact">联系</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <h1>欢迎来到我的网站</h1>
+            <p>这是一个简单而美观的网页示例</p>
+            <button id="welcomeBtn">点击我</button>
+        </section>
+
+        <section id="about" class="content-section">
+            <h2>关于我们</h2>
+            <p>这是一个示例网站，展示了如何使用 HTML、CSS 和 JavaScript 创建基本的网页结构。</p>
+        </section>
+
+        <section id="services" class="content-section">
+            <h2>我们的服务</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <h3>网页设计</h3>
+                    <p>美观现代的网页设计</p>
+                </div>
+                <div class="service-card">
+                    <h3>开发</h3>
+                    <p>高质量的前端开发</p>
+                </div>
+                <div class="service-card">
+                    <h3>咨询</h3>
+                    <p>专业的技术咨询</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="content-section">
+            <h2>联系我们</h2>
+            <form id="contactForm">
+                <input type="text" id="name" placeholder="您的姓名" required>
+                <input type="email" id="email" placeholder="您的邮箱" required>
+                <textarea id="message" placeholder="您的消息" rows="4" required></textarea>
+                <button type="submit">发送消息</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 我的简易网站. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
